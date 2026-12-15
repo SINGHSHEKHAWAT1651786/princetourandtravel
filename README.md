@@ -1,40 +1,39 @@
-# PRINCE Tour & Travel — React + MUI + GSAP taxi & tour website
+# Prince Tour & Travel
 
-Placeholder brand. Swap in your own name, contacts, photos, rates and copy before launch.
+A responsive travel website for exploring Rajasthan and India, planning customized tours, and browsing private car rental options. Built with React, Vite, Material UI, and GSAP.
 
-## Run it
+## Run locally
+
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # production build in /dist
+npm run dev
+npm run build
 npm run preview
 ```
 
-## Where to edit
+The development server runs at `http://localhost:5173`.
+
+## Project configuration
+
 | What | File |
 |---|---|
-| Brand, phone, WhatsApp, email, address, map, stats, tariff rules | `src/config/site.js` |
-| Fleet (rates, seats, features, pitch, local packages) | `src/data/vehicles.js` |
-| Tour packages and itineraries | `src/data/packages.js` |
-| Services, steps, FAQs, testimonials | `src/data/content.js` |
-| Colours and fonts | `src/theme.js`, `src/styles/global.css`, `index.html` |
-| Vehicle and place images | `public/images/cars/*`, `public/images/places/*` (SVG placeholders; replace with your own WebP photos, 4:3 for cars) |
+| Business contact details, address, map, hours, and vehicle tariff rules | `src/config/site.js` |
+| Fleet vehicles and rental details | `src/data/vehicles.js` |
+| Tour package content | `src/data/packages.js`, `src/data/sourceTours.js`, `src/data/sourceTourItineraries.js` |
+| Page and homepage content | `src/data/content.js`, `src/data/princeHome.js`, `src/data/sourcePages.js` |
+| Theme and global styles | `src/theme.js`, `src/styles/global.css` |
+| Pages and routes | `src/pages/`, `src/App.jsx` |
+| Public images and branding | `public/images/` |
 
-Fare logic (`src/lib/fare.js`): `max(trip km, days × minKmPerDay) × ratePerKm + days × driverAllowance + nights × nightCharge`. Tolls, parking and state tax are shown as extras.
+## Features
 
-## Animations
-- `src/hooks/useGsap.js`: wraps every animation in `gsap.context()` and reverts it on unmount, so it is StrictMode-safe. Skips everything when `prefers-reduced-motion` is set.
-- `RevealText`: word or character mask reveals (hero uses characters driven by a timeline).
-- `ClipImage`: clip-path wipe with the image easing down from a zoom.
-- `Reveal`: `ScrollTrigger.batch` staggered entrances for any child marked `data-reveal`.
-- `Counter`: number tween when it enters the viewport.
-- Home: staged hero timeline, hero and image parallax (scrub), velocity-reactive marquee, pinned horizontal "How booking works" with a progress bar (desktop only; stacks on mobile through `gsap.matchMedia`).
-- Package page: itinerary line that draws itself as you scroll.
-- CSS hovers (`global.css`): card lift and scale, image zoom, sliding button fills, animated nav underline.
+- Responsive pages for destinations, tour packages, experiences, car rentals, about, contact, and booking enquiries.
+- Contact and enquiry links for phone, email, and WhatsApp.
+- Fare estimation using the vehicle tariff settings in `src/config/site.js`.
+- GSAP-based page and scroll animations, with reduced-motion support.
 
-## Before launch
-- The enquiry form opens WhatsApp with the details. To store leads, POST to a backend (Formspree, a serverless function, Google Sheets) in `EnquiryForm.jsx`, and add Cloudflare Turnstile.
-- Add GA4. `track()` in `src/lib/links.js` already fires `click_call`, `click_whatsapp`, `form_submit` and `fare_estimate_whatsapp` once `gtag` is on the page.
-- On your host, rewrite all routes to `index.html` so the single-page app works (Netlify `_redirects`: `/* /index.html 200`; Vercel does this automatically for Vite).
-- For better SEO, prerender the routes (e.g. `vite-plugin-ssg`) or move to Next.js, since search engines index static HTML more reliably than a client-rendered SPA.
-- Replace every placeholder testimonial, stat, legal page and photo with real, verifiable content.
+## Build and deployment
+
+Run `npm run build` to generate the production site in `dist/`. Configure the web host to serve `index.html` for client-side routes; `public/_redirects` includes a Netlify rewrite rule.
+
+The enquiry form opens WhatsApp with the submitted details. Connecting it to lead storage requires a backend or a form service.
