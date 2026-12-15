@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EEE2"/><stop offset="1" stop-color="#EAD9C2"/></linearGradient>
+<radialGradient id="sun" cx=".78" cy=".22" r=".35"><stop offset="0" stop-color="#7A2E4A" stop-opacity=".35"/><stop offset="1" stop-color="#7A2E4A" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/><rect width="800" height="600" fill="url(#sun)"/>
+<ellipse cx="400" cy="452" rx="320" ry="22" fill="#12161F" opacity=".14"/>
+<g transform="translate(50 190)">
+<path d="M45 245 L45 120 Q45 80 90 78 L520 78 Q560 80 585 120 L640 185 Q655 200 655 225 L655 258 L45 258 Z" fill="#7A2E4A"/><rect x="80" y="100" width="90" height="62" rx="8" fill="#fff" opacity=".28"/><rect x="185" y="100" width="90" height="62" rx="8" fill="#fff" opacity=".28"/><rect x="290" y="100" width="90" height="62" rx="8" fill="#fff" opacity=".28"/><rect x="395" y="100" width="90" height="62" rx="8" fill="#fff" opacity=".28"/><path d="M500 100 L530 100 Q555 104 570 130 L595 170 L500 170 Z" fill="#fff" opacity=".28"/>
+<circle cx="170" cy="258" r="44" fill="#12161F"/><circle cx="170" cy="258" r="18" fill="#D9CBB6"/>
+<circle cx="545" cy="258" r="44" fill="#12161F"/><circle cx="545" cy="258" r="18" fill="#D9CBB6"/>
+</g>
+<text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#12161F" opacity=".4">PLACEHOLDER — ADD YOUR PHOTO</text>
+</svg>

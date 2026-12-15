@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EEE2"/><stop offset="1" stop-color="#EAD9C2"/></linearGradient>
+<radialGradient id="sun" cx=".78" cy=".22" r=".35"><stop offset="0" stop-color="#3A5A8C" stop-opacity=".35"/><stop offset="1" stop-color="#3A5A8C" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/><rect width="800" height="600" fill="url(#sun)"/>
+<ellipse cx="400" cy="452" rx="320" ry="22" fill="#12161F" opacity=".14"/>
+<g transform="translate(50 190)">
+<path d="M55 232 Q60 180 110 175 L170 115 Q190 98 240 98 L470 98 Q505 100 525 130 L560 175 L615 182 Q648 190 648 232 L648 258 L55 258 Z" fill="#3A5A8C"/><path d="M185 125 Q200 110 240 110 L330 110 L330 172 L130 172 Z M345 110 L465 110 Q490 112 505 135 L535 172 L345 172 Z" fill="#ffffff" opacity=".28"/>
+<circle cx="170" cy="258" r="44" fill="#12161F"/><circle cx="170" cy="258" r="18" fill="#D9CBB6"/>
+<circle cx="530" cy="258" r="44" fill="#12161F"/><circle cx="530" cy="258" r="18" fill="#D9CBB6"/>
+</g>
+<text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#12161F" opacity=".4">PLACEHOLDER — ADD YOUR PHOTO</text>
+</svg>
