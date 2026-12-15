@@ -1,4 +1,4 @@
-# Yatra Cabs & Tours — React + MUI + GSAP taxi & tour website
+# PRINCE Tour & Travel — React + MUI + GSAP taxi & tour website
 
 Placeholder brand. Swap in your own name, contacts, photos, rates and copy before launch.
 
